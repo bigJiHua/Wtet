@@ -1,0 +1,41 @@
+# 依赖
+node_modules/
+
+# Nuxt 构建产物
+.nuxt/
+.output/
+dist/
+
+# SQLite 数据库
+data/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+
+# 环境变量（包含敏感配置）
+.env
+.env.*
+!.env.example
+
+# 本地配置文件
+*.local
+
+# 日志
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# Nuxt Nitro
+.nitro/
+
+# 缓存
+.cache/
